@@ -144,8 +144,8 @@ def draw_figures(results_dir: Path, figures_dir: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description='Reproduce the PDF figures from real analysis CSV files.')
-    parser.add_argument('--results', type=Path, default=ROOT / 'results_real')
-    parser.add_argument('--figures', type=Path, default=ROOT / 'figures')
+    parser.add_argument('--results', type=Path, default=ROOT)
+    parser.add_argument('--figures', type=Path, default=ROOT)
     args = parser.parse_args()
     draw_figures(args.results, args.figures)
 
