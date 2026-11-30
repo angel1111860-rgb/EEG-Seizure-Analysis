@@ -1,0 +1,207 @@
+{
+  "status": "COMPLETE",
+  "data_type": "REAL_CHB_MIT_EEG",
+  "dataset_url": "https://physionet.org/content/chbmit/1.0.0/",
+  "processed_at_utc": "2026-11-30T09:00:46.083086+00:00",
+  "required_cases": [
+    "chb01",
+    "chb02",
+    "chb03",
+    "chb05",
+    "chb08",
+    "chb11",
+    "chb13",
+    "chb14"
+  ],
+  "completed_cases": [
+    "chb01",
+    "chb02",
+    "chb03",
+    "chb05",
+    "chb08",
+    "chb11",
+    "chb13",
+    "chb14"
+  ],
+  "channels": [
+    "FP1-F7",
+    "FP2-F8"
+  ],
+  "window_seconds": 10,
+  "controls_per_case": 3,
+  "seizure_margin_seconds": 120,
+  "selection": "Central 10s of first eligible annotated seizure; three evenly spread eligible control windows per EDF; same channels and lengths",
+  "annotation": "Labels from official published summary, not model predictions",
+  "signal_processing": "Raw signal, no filtering, Welch PSD Hann 4s 50% overlap; uV for amplitude, uV^2 band power",
+  "unit_of_analysis": "One distinct CHB case per channel; controls averaged within case. Multiple controls are NOT independent participants.",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "mne": "1.13.2",
+    "matplotlib": "3.11.2"
+  },
+  "audit": [
+    {
+      "case_id": "chb01",
+      "edf_file": "chb01_03.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          2996.0,
+          3036.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 42399744
+    },
+    {
+      "case_id": "chb02",
+      "edf_file": "chb02_16.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          130.0,
+          212.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 11299328
+    },
+    {
+      "case_id": "chb03",
+      "edf_file": "chb03_01.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          362.0,
+          414.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 42399744
+    },
+    {
+      "case_id": "chb05",
+      "edf_file": "chb05_06.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          417.0,
+          532.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 42399744
+    },
+    {
+      "case_id": "chb08",
+      "edf_file": "chb08_02.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          2670.0,
+          2841.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 42399744
+    },
+    {
+      "case_id": "chb11",
+      "edf_file": "chb11_82.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          298.0,
+          320.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 51617024
+    },
+    {
+      "case_id": "chb13",
+      "edf_file": "chb13_40.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 2,
+      "official_intervals": [
+        [
+          142.0,
+          173.0
+        ],
+        [
+          530.0,
+          594.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 40556288
+    },
+    {
+      "case_id": "chb14",
+      "edf_file": "chb14_03.edf",
+      "status": "ok",
+      "reason": "",
+      "n_seizure_intervals": 1,
+      "official_intervals": [
+        [
+          1986.0,
+          2000.0
+        ]
+      ],
+      "n_epoch_rows": 8,
+      "channels": [
+        "FP1-F7",
+        "FP2-F8"
+      ],
+      "edf_bytes": 51617024
+    }
+  ],
+  "limitations": [
+    "Same-patient nonictal controls, not healthy subjects",
+    "Observational differences do not establish causation or diagnosis",
+    "No artifact rejection; sleep and movement state not controlled",
+    "Case chb21 not included as it duplicates a person from chb01"
+  ]
+}

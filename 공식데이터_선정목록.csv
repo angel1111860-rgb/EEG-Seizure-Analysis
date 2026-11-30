@@ -1,0 +1,9 @@
+case_id,edf_file,first_official_seizure_start_s,first_official_seizure_end_s,source_summary_url
+chb01,chb01_03.edf,2996,3036,https://physionet.org/content/chbmit/1.0.0/chb01/chb01-summary.txt
+chb02,chb02_16.edf,130,212,https://physionet.org/content/chbmit/1.0.0/chb02/chb02-summary.txt
+chb03,chb03_01.edf,362,414,https://physionet.org/content/chbmit/1.0.0/chb03/chb03-summary.txt
+chb05,chb05_06.edf,417,532,https://physionet.org/content/chbmit/1.0.0/chb05/chb05-summary.txt
+chb08,chb08_02.edf,2670,2841,https://physionet.org/content/chbmit/1.0.0/chb08/chb08-summary.txt
+chb11,chb11_82.edf,298,320,https://physionet.org/content/chbmit/1.0.0/chb11/chb11-summary.txt
+chb13,chb13_40.edf,142,173,https://physionet.org/content/chbmit/1.0.0/chb13/chb13-summary.txt
+chb14,chb14_03.edf,1986,2000,https://physionet.org/content/chbmit/1.0.0/chb14/chb14-summary.txt

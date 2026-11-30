@@ -1,0 +1,41 @@
+{
+  "source": "user-supplied run audit and two posted CSVs",
+  "status": "COMPLETE",
+  "cases": 8,
+  "epochs": 64,
+  "pairs": 16,
+  "controls": 48,
+  "seizure_segments": 16,
+  "channels": 2,
+  "checks_passed": 982,
+  "checks_failed": 0,
+  "channels_summary": {
+    "FP1-F7": {
+      "increase_count": 7,
+      "n": 8,
+      "median_ratio": 2.289711430763815,
+      "min_ratio": 0.9252570830153706,
+      "max_ratio": 4.499049992900424,
+      "delta_relative_increased": 3
+    },
+    "FP2-F8": {
+      "increase_count": 6,
+      "n": 8,
+      "median_ratio": 1.691964537701256,
+      "min_ratio": 0.4720037856844599,
+      "max_ratio": 3.099077014914029,
+      "delta_relative_increased": 4
+    }
+  },
+  "sensitivity_exploratory": true,
+  "sensitivity": {
+    "median_baseline_increases_FP1-F7": 7,
+    "median_baseline_increases_FP2-F8": 7,
+    "chb13_FP2F8_mean_ratio": 0.4720037856844599,
+    "chb13_FP2F8_median_ratio": 2.1785360925909676
+  },
+  "checksum_cleaned_csv": {
+    "epoch_features.csv": "c0ddfc680544cc0515c0372641c16c34e49c400afc4af38aa174859f252acff7",
+    "case_paired.csv": "74ca9b729fd24fc3d21d1cf7f226fec52e981bc2921f817f2919eb634911531e"
+  }
+}
