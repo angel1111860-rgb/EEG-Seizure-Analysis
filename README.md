@@ -114,4 +114,3 @@ python final_eeg_report.py
 - [MNE-Python 공식 문서](https://mne.tools/stable/index.html)
 - [SciPy의 Welch PSD 문서](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html)
 
-최종 발표자료(PDF)는 수업의 발표자료 제출란에 별도로 제출합니다.
