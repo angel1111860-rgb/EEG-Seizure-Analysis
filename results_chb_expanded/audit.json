@@ -1,0 +1,47 @@
+{
+  "status": "COMPLETE",
+  "dataset": "chbmit",
+  "dataset_source": "https://physionet.org/files/chbmit/1.0.0",
+  "requested": [
+    "chb04",
+    "chb06"
+  ],
+  "completed": [
+    "chb04",
+    "chb06"
+  ],
+  "n_independent_subjects": 2,
+  "n_channel_epoch_rows": 16,
+  "channels": [
+    "FP1-F7",
+    "FP2-F8"
+  ],
+  "created_utc": "2026-12-14T07:54:29.949316+00:00",
+  "control_policy": "3 same-file 10s nonictal controls; exclude all seizure +/-120s",
+  "subject_unit": "One annotated recording per unique subject, two channels",
+  "limitations": [
+    "Source cohorts analysed separately; never pool unadjusted groups",
+    "No artifact/sleep state filtering, no diagnosis or causality",
+    "Siena referential channels are subtracted to form bipolar FP1-F7 and FP2-F8"
+  ],
+  "audit": [
+    {
+      "subject": "chb04",
+      "status": "ok",
+      "edf_file": "chb04_05.edf",
+      "n_epochs": 8,
+      "seizure_intervals": 1,
+      "rejected_annotations": [],
+      "montage": "existing bipolar EDF"
+    },
+    {
+      "subject": "chb06",
+      "status": "ok",
+      "edf_file": "chb06_01.edf",
+      "n_epochs": 8,
+      "seizure_intervals": 3,
+      "rejected_annotations": [],
+      "montage": "existing bipolar EDF"
+    }
+  ]
+}

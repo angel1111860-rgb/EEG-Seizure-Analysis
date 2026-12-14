@@ -1,0 +1,106 @@
+{
+  "status": "VERIFIED_FROM_UPLOADED_CSV",
+  "note": "Original EDF files were not independently reprocessed by this report script.",
+  "data_sources": 2,
+  "case_ids_total": 12,
+  "n_channel_epochs": 96,
+  "n_channel_seizure_epochs": 24,
+  "n_channel_control_epochs": 72,
+  "checks_passed": 924,
+  "chbmit": {
+    "n_cases": 10,
+    "channels": {
+      "FP1-F7": {
+        "n": 10,
+        "rms_increase": 7,
+        "median_rms_ratio": 1.690773714340552,
+        "delta_relative_increase": 5
+      },
+      "FP2-F8": {
+        "n": 10,
+        "rms_increase": 6,
+        "median_rms_ratio": 1.4363389868432663,
+        "delta_relative_increase": 4
+      }
+    },
+    "case_ids": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb08",
+      "chb11",
+      "chb13",
+      "chb14"
+    ]
+  },
+  "siena": {
+    "n_cases": 2,
+    "channels": {
+      "FP1-F7": {
+        "n": 2,
+        "rms_increase": 1,
+        "median_rms_ratio": 3.036463733316869,
+        "delta_relative_increase": 0
+      },
+      "FP2-F8": {
+        "n": 2,
+        "rms_increase": 2,
+        "median_rms_ratio": 2.534835481255171,
+        "delta_relative_increase": 0
+      }
+    },
+    "case_ids": [
+      "PN00",
+      "PN03"
+    ]
+  },
+  "baseline": {
+    "n_cases": 8,
+    "channels": {
+      "FP1-F7": {
+        "n": 8,
+        "rms_increase": 7,
+        "median_rms_ratio": 2.289711430763815,
+        "delta_relative_increase": 3
+      },
+      "FP2-F8": {
+        "n": 8,
+        "rms_increase": 6,
+        "median_rms_ratio": 1.691964537701256,
+        "delta_relative_increase": 4
+      }
+    }
+  },
+  "chb_added": {
+    "n_cases": 2,
+    "channels": {
+      "FP1-F7": {
+        "n": 2,
+        "rms_increase": 0,
+        "median_rms_ratio": 0.63187159288531,
+        "delta_relative_increase": 2
+      },
+      "FP2-F8": {
+        "n": 2,
+        "rms_increase": 0,
+        "median_rms_ratio": 0.5134120250127266,
+        "delta_relative_increase": 0
+      }
+    }
+  },
+  "source_dirs": [
+    "results_real",
+    "results_chb_expanded",
+    "results_siena"
+  ],
+  "exclude": "results_siena_backup (PARTIAL; duplicate PN00)",
+  "limitations": [
+    "Unfiltered artifacts and sleep states",
+    "One annotated recording and one seizure epoch per selected case",
+    "CHB-MIT and Siena analysed separately, not pooled",
+    "No prediction, causal inference, or diagnostic performance assessment"
+  ]
+}

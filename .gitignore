@@ -1,7 +1,8 @@
+# Local Python environments / caches
 .venv/
 __pycache__/
 .pytest_cache/
-data/
-*.edf
-*.edf.part
-.DS_Store
+# Raw EEG EDF may be large and must not be submitted as source code
+data/**/*.edf
+data/**/*summary.txt
+# CSV summaries, audit JSON, and visualizations are intentionally included

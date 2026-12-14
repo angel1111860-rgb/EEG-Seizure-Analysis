@@ -1,0 +1,56 @@
+{
+  "datasets": [
+    {
+      "name": "CHB-MIT baseline",
+      "status": "COMPLETE",
+      "subjects": 8,
+      "channels": {
+        "FP1-F7": {
+          "n_subjects": 8,
+          "rms_increase": 7,
+          "median_rms_ratio": 2.289711430763815
+        },
+        "FP2-F8": {
+          "n_subjects": 8,
+          "rms_increase": 6,
+          "median_rms_ratio": 1.691964537701256
+        }
+      }
+    },
+    {
+      "name": "CHB-MIT additional",
+      "status": "COMPLETE",
+      "subjects": 2,
+      "channels": {
+        "FP1-F7": {
+          "n_subjects": 2,
+          "rms_increase": 0,
+          "median_rms_ratio": 0.63187159288531
+        },
+        "FP2-F8": {
+          "n_subjects": 2,
+          "rms_increase": 0,
+          "median_rms_ratio": 0.5134120250127266
+        }
+      }
+    },
+    {
+      "name": "Siena additional",
+      "status": "COMPLETE",
+      "subjects": 2,
+      "channels": {
+        "FP1-F7": {
+          "n_subjects": 2,
+          "rms_increase": 1,
+          "median_rms_ratio": 3.036463733316869
+        },
+        "FP2-F8": {
+          "n_subjects": 2,
+          "rms_increase": 2,
+          "median_rms_ratio": 2.534835481255171
+        }
+      }
+    }
+  ],
+  "warning": "No independent patient count is inferred by summing controls, channels or epochs. CHB and Siena results are not pooled."
+}
